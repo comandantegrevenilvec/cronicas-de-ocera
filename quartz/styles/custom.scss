@@ -1,0 +1,88 @@
+@use "./variables.scss" as *;
+
+// Crônicas de Ocera — identidade visual
+// Títulos em serifa humanista, corpo em serifa de leitura, paleta de pergaminho e tinta.
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+h1 {
+  font-size: 2.6rem;
+  line-height: 1.1;
+}
+
+h2 {
+  margin-top: 2.2rem;
+  padding-bottom: 0.2rem;
+  border-bottom: 1px solid var(--lightgray);
+}
+
+article {
+  font-size: 1.12rem;
+  line-height: 1.7;
+
+  p {
+    margin: 0.9rem 0;
+  }
+}
+
+blockquote {
+  border-left: 3px solid var(--secondary);
+  font-style: italic;
+  padding: 0.2rem 1rem;
+  color: var(--darkgray);
+}
+
+// Avisos (a confirmar / fonte)
+.callout {
+  border-radius: 4px;
+  border: 1px solid var(--lightgray);
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+
+  th, td {
+    padding: 0.5rem 0.75rem;
+    border-bottom: 1px solid var(--lightgray);
+  }
+
+  th {
+    font-variant: small-caps;
+    letter-spacing: 0.05em;
+    text-align: left;
+  }
+}
+
+a.internal {
+  background-color: transparent;
+  border-bottom: 1px dotted var(--secondary);
+  padding: 0;
+
+  &:hover {
+    background-color: var(--highlight);
+  }
+}
+
+.page-title {
+  font-family: var(--headerFont);
+  font-weight: 700;
+  font-size: 1.7rem;
+}
+
+// Avisos nas cores do site, em vez do azul-ciano padrão
+.callout[data-callout="info"],
+.callout[data-callout="note"] {
+  --color: var(--tertiary);
+  --border: var(--tertiary);
+  --bg: var(--highlight);
+}
+
+.callout[data-callout="warning"] {
+  --color: var(--secondary);
+  --border: var(--secondary);
+  --bg: var(--highlight);
+}

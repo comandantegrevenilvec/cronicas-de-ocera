@@ -1,0 +1,49 @@
+# Crônicas de Ocera — configuração do site.
+# Parte da configuração padrão do Quartz e muda só o que é nosso.
+extends: default
+configuration:
+  pageTitle: Crônicas de Ocera
+  locale: pt-BR
+  baseUrl: comandantegrevenilvec.github.io/cronicas-de-ocera
+  analytics: null
+  theme:
+    fontOrigin: googleFonts
+    cdnCaching: true
+    typography:
+      header: Cormorant Garamond
+      body: Source Serif 4
+      code: IBM Plex Mono
+    colors:
+      lightMode:
+        light: "#f4ecdc"
+        lightgray: "#e3d7bf"
+        gray: "#8a7a63"
+        darkgray: "#4a3d2e"
+        dark: "#241b12"
+        secondary: "#8c2f1b"
+        tertiary: "#3f6e68"
+        highlight: rgba(140, 47, 27, 0.10)
+        textHighlight: "#e9c46a88"
+      darkMode:
+        light: "#14110e"
+        lightgray: "#2c251d"
+        gray: "#8d7f6a"
+        darkgray: "#d8ccb4"
+        dark: "#f0e6d0"
+        secondary: "#d9a441"
+        tertiary: "#7fb3a8"
+        highlight: rgba(217, 164, 65, 0.12)
+        textHighlight: "#d9a44155"
+plugins:
+  # Datas de modificação mostrariam o dia da geração do site; cada crônica já traz a data da sessão.
+  - source: "@quartz-community/created-modified-date"
+    enabled: false
+  - source: "@quartz-community/breadcrumbs"
+    options:
+      rootName: Início
+  - source: "@quartz-community/note-properties"
+    options:
+      hidePropertiesView: true
+  - source: "@quartz-community/footer"
+    options:
+      links: {}
