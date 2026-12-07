@@ -9,7 +9,7 @@ tags: [crônica, aurora-dourada, reflexos-sombrios, caverna-ecoante]
 Em cena: [[Ronin]], [[Cad Burton]], [[Moglaster]], [[Silas]], [[Hagen]] e [[Varda]]. [[Chagas]] não participou da cena nesta noite.
 
 > [!info] Fonte
-> Esta crônica foi escrita a partir da transcrição automática da gravação, ainda não conferida com o áudio. Nomes e valores marcados com *a confirmar* podem mudar.
+> Esta crônica foi escrita a partir da transcrição automática da gravação, ainda não conferida com o áudio. Valores e detalhes marcados com *a confirmar* podem mudar.
 
 ## Antes
 
