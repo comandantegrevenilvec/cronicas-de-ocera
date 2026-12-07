@@ -1,33 +1,93 @@
 @use "./variables.scss" as *;
 
 // Crônicas de Ocera — identidade visual
-// Títulos em serifa humanista, corpo em serifa de leitura, paleta de pergaminho e tinta.
+// Livro de campanha: pergaminho, tinta, selo vermelho e ouro.
+
+$emblema: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 200 200%22 fill=%22none%22 stroke=%22%23000%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 %3E%3Ccircle cx=%22100%22 cy=%22100%22 r=%2295%22 stroke-width=%225%22/%3E%0A%3Ccircle cx=%22100%22 cy=%22100%22 r=%2280%22 stroke-width=%221.6%22/%3E%0A%3Cg stroke-width=%221.6%22%3E%3Cline x1=%22100.0%22 y1=%2216.5%22 x2=%22100.0%22 y2=%229.0%22/%3E%3Cline x1=%22121.9%22 y1=%2218.4%22 x2=%22123.3%22 y2=%2213.1%22/%3E%3Cline x1=%22142.2%22 y1=%2226.8%22 x2=%22145.0%22 y2=%2222.1%22/%3E%3Cline x1=%22159.8%22 y1=%2240.2%22 x2=%22163.6%22 y2=%2236.4%22/%3E%3Cline x1=%22173.2%22 y1=%2257.7%22 x2=%22177.9%22 y2=%2255.0%22/%3E%3Cline x1=%22181.6%22 y1=%2278.1%22 x2=%22186.9%22 y2=%2276.7%22/%3E%3Cline x1=%22183.5%22 y1=%22100.0%22 x2=%22191.0%22 y2=%22100.0%22/%3E%3Cline x1=%22181.6%22 y1=%22121.9%22 x2=%22186.9%22 y2=%22123.3%22/%3E%3Cline x1=%22173.2%22 y1=%22142.2%22 x2=%22177.9%22 y2=%22145.0%22/%3E%3Cline x1=%22159.8%22 y1=%22159.8%22 x2=%22163.6%22 y2=%22163.6%22/%3E%3Cline x1=%22142.2%22 y1=%22173.2%22 x2=%22145.0%22 y2=%22177.9%22/%3E%3Cline x1=%22121.9%22 y1=%22181.6%22 x2=%22123.3%22 y2=%22186.9%22/%3E%3Cline x1=%22100.0%22 y1=%22183.5%22 x2=%22100.0%22 y2=%22191.0%22/%3E%3Cline x1=%2278.1%22 y1=%22181.6%22 x2=%2276.7%22 y2=%22186.9%22/%3E%3Cline x1=%2257.7%22 y1=%22173.2%22 x2=%2255.0%22 y2=%22177.9%22/%3E%3Cline x1=%2240.2%22 y1=%22159.8%22 x2=%2236.4%22 y2=%22163.6%22/%3E%3Cline x1=%2226.8%22 y1=%22142.3%22 x2=%2222.1%22 y2=%22145.0%22/%3E%3Cline x1=%2218.4%22 y1=%22121.9%22 x2=%2213.1%22 y2=%22123.3%22/%3E%3Cline x1=%2216.5%22 y1=%22100.0%22 x2=%229.0%22 y2=%22100.0%22/%3E%3Cline x1=%2218.4%22 y1=%2278.1%22 x2=%2213.1%22 y2=%2276.7%22/%3E%3Cline x1=%2226.8%22 y1=%2257.7%22 x2=%2222.1%22 y2=%2255.0%22/%3E%3Cline x1=%2240.2%22 y1=%2240.2%22 x2=%2236.4%22 y2=%2236.4%22/%3E%3Cline x1=%2257.7%22 y1=%2226.8%22 x2=%2255.0%22 y2=%2222.1%22/%3E%3Cline x1=%2278.1%22 y1=%2218.4%22 x2=%2276.7%22 y2=%2213.1%22/%3E%3C/g%3E%0A%3Cpath d=%22M100 34 L110 68 L90 98 L110 122 L92 152 L100 168%22 stroke-width=%225.5%22/%3E%0A%3Cpath d=%22M64 100 L100 91 L136 100 L100 109 Z%22 fill=%22%23000%22 stroke-width=%221.2%22/%3E%0A%3Ccircle cx=%22100%22 cy=%22100%22 r=%223.2%22 fill=%22none%22 stroke=%22none%22/%3E%3C/svg%3E");
+$grao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .1 0 0 0 .13 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+
+// ---------- Base ----------
+html { scroll-behavior: smooth; }
+
+body {
+  background-image: $grao;
+  background-size: 220px 220px;
+  background-blend-mode: multiply;
+}
+
+:root[saved-theme="dark"] body {
+  background-image: radial-gradient(ellipse at 50% 0%, rgba(217, 164, 65, 0.06), transparent 60%);
+  background-size: auto;
+}
 
 h1, h2, h3, h4, h5, h6 {
   font-weight: 600;
   letter-spacing: 0.01em;
 }
 
-h1 {
-  font-size: 2.6rem;
-  line-height: 1.1;
-}
+h1 { font-size: 2.7rem; line-height: 1.08; }
 
 h2 {
-  margin-top: 2.2rem;
-  padding-bottom: 0.2rem;
+  margin-top: 2.4rem;
+  padding-bottom: 0.25rem;
   border-bottom: 1px solid var(--lightgray);
 }
 
-article {
-  font-size: 1.12rem;
-  line-height: 1.7;
+// pequeno losango no fim do filete, como nos livros de regras
+article h2 {
+  position: relative;
 
-  p {
-    margin: 0.9rem 0;
+  &::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: -4px;
+    width: 7px;
+    height: 7px;
+    background: var(--secondary);
+    transform: rotate(45deg);
   }
 }
 
+article {
+  font-size: 1.14rem;
+  line-height: 1.72;
+
+  p { margin: 0.95rem 0; }
+}
+
+// ---------- Marca (emblema) ----------
+.page-title {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--headerFont);
+  font-weight: 700;
+  font-size: 1.75rem;
+
+  &::before {
+    content: "";
+    flex: none;
+    width: 2.1rem;
+    height: 2.1rem;
+    background: var(--secondary);
+    -webkit-mask: $emblema center / contain no-repeat;
+    mask: $emblema center / contain no-repeat;
+  }
+}
+
+// ---------- Letra capitular na primeira cena ----------
+.el-h2:has(h2#antes) + .el-p > p::first-letter {
+  float: left;
+  font-family: var(--headerFont);
+  font-weight: 700;
+  font-size: 3.7rem;
+  line-height: 0.82;
+  padding: 0.28rem 0.5rem 0 0;
+  color: var(--secondary);
+}
+
+// ---------- Citações e avisos ----------
 blockquote {
   border-left: 3px solid var(--secondary);
   font-style: italic;
@@ -35,12 +95,26 @@ blockquote {
   color: var(--darkgray);
 }
 
-// Avisos (a confirmar / fonte)
 .callout {
-  border-radius: 4px;
+  border-radius: 3px;
   border: 1px solid var(--lightgray);
+  box-shadow: 0 1px 0 var(--lightgray);
 }
 
+.callout[data-callout="info"],
+.callout[data-callout="note"] {
+  --color: var(--tertiary);
+  --border: var(--tertiary);
+  --bg: color-mix(in srgb, var(--tertiary) 9%, transparent);
+}
+
+.callout[data-callout="warning"] {
+  --color: var(--secondary);
+  --border: var(--secondary);
+  --bg: color-mix(in srgb, var(--secondary) 8%, transparent);
+}
+
+// ---------- Tabelas, links, divisores ----------
 table {
   border-collapse: collapse;
   width: 100%;
@@ -61,28 +135,63 @@ a.internal {
   background-color: transparent;
   border-bottom: 1px dotted var(--secondary);
   padding: 0;
+  transition: background-color 0.15s;
 
-  &:hover {
-    background-color: var(--highlight);
+  &:hover { background-color: var(--highlight); }
+}
+
+hr {
+  border: 0;
+  height: 1.4rem;
+  margin: 2rem 0;
+  text-align: center;
+  overflow: visible;
+  background: none;
+
+  &::before {
+    content: "✦";
+    color: var(--secondary);
+    font-size: 0.9rem;
+    letter-spacing: 1rem;
+    padding-left: 1rem;
   }
 }
 
-.page-title {
-  font-family: var(--headerFont);
-  font-weight: 700;
-  font-size: 1.7rem;
+// ---------- Página inicial: capa do livro ----------
+body[data-slug="index"] {
+  .page-header { text-align: center; }
+
+  h1.article-title {
+    font-size: 3.4rem;
+    margin-top: 0.4rem;
+
+    &::before {
+      content: "";
+      display: block;
+      width: 6.5rem;
+      height: 6.5rem;
+      margin: 0 auto 0.6rem;
+      background: var(--secondary);
+      -webkit-mask: $emblema center / contain no-repeat;
+      mask: $emblema center / contain no-repeat;
+    }
+  }
+
+  .content-meta { display: none; }
+
+  article > blockquote:first-of-type,
+  .el-blockquote:first-of-type blockquote {
+    text-align: center;
+    border-left: 0;
+    border-top: 1px solid var(--lightgray);
+    border-bottom: 1px solid var(--lightgray);
+    padding: 0.9rem 1rem;
+    font-size: 1.25rem;
+  }
 }
 
-// Avisos nas cores do site, em vez do azul-ciano padrão
-.callout[data-callout="info"],
-.callout[data-callout="note"] {
-  --color: var(--tertiary);
-  --border: var(--tertiary);
-  --bg: var(--highlight);
-}
-
-.callout[data-callout="warning"] {
-  --color: var(--secondary);
-  --border: var(--secondary);
-  --bg: var(--highlight);
+// ---------- Celular ----------
+@media all and (max-width: 800px) {
+  h1 { font-size: 2.2rem; }
+  body[data-slug="index"] h1.article-title { font-size: 2.6rem; }
 }
