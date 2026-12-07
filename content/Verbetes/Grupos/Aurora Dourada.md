@@ -15,7 +15,7 @@ O grupo é diferente dos [[Os Cinco de Erenduin|Cinco de Erenduin]], embora os d
 - [[Ronin]], guerreiro meio-orc.
 - [[Moglaster]], alto elfo.
 - [[Chagas]], mago.
-- [[Silas]], aliado do grupo na sessão de 07/11 (papel a confirmar).
+- [[Silas]], personagem de jogador que luta ao lado do grupo na sessão de 07/11.
 
 ## Crônicas
 
