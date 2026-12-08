@@ -18,6 +18,7 @@ Não se sabe ainda quanto tempo passa entre a Saga do Inferno e a frente da Auro
 
 | Data da sessão | Frente | Crônica |
 |---|---|---|
+| 22/01/2024 | A confirmar | [[Sessão de apresentação de Kirian e Dimitri]] |
 | 04/07/2026 | Aurora Dourada | [[2026-07-04 A fissura da Caverna Ecoante]] |
 | 18/07/2026 | Aurora Dourada | [[2026-07-18 Atrás de Clair]] |
 | 12/09/2026 | Aurora Dourada | [[2026-09-12 O intendente e o portal]] |
